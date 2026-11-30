@@ -1,0 +1,42 @@
+notebook pipeline loaded (12s)
+2631 segments, 163 positives; 27 configs x 5 folds x 2 models; test refits over seeds [13, 1, 2, 3, 4]
+  GraphSAGE          fold 0: best on validation {'dropout': 0.5, 'hidden': 16, 'lr': 0.02}  (71s)
+  GraphSAGE          fold 1: best on validation {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}  (143s)
+  GraphSAGE          fold 2: best on validation {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}  (216s)
+  GraphSAGE          fold 3: best on validation {'dropout': 0.5, 'hidden': 8, 'lr': 0.02}  (285s)
+  GraphSAGE          fold 4: best on validation {'dropout': 0.7, 'hidden': 16, 'lr': 0.02}  (390s)
+  GraphSAGE (adj.)   fold 0: best on validation {'dropout': 0.3, 'hidden': 8, 'lr': 0.01}  (70s)
+  GraphSAGE (adj.)   fold 1: best on validation {'dropout': 0.3, 'hidden': 16, 'lr': 0.005}  (142s)
+  GraphSAGE (adj.)   fold 2: best on validation {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}  (214s)
+  GraphSAGE (adj.)   fold 3: best on validation {'dropout': 0.3, 'hidden': 16, 'lr': 0.02}  (283s)
+  GraphSAGE (adj.)   fold 4: best on validation {'dropout': 0.5, 'hidden': 8, 'lr': 0.01}  (352s)
+
+Validation AUC-PR, one setting varied at a time (others at default), mean over outer folds:
+               default  GraphSAGE  GraphSAGE (adj.)
+setting value                                      
+dropout 0.300               0.543             0.566
+        0.500      yes      0.512             0.596
+        0.700               0.545             0.561
+hidden  8.000               0.543             0.581
+        16.000     yes      0.512             0.596
+        32.000              0.515             0.532
+lr      0.005               0.546             0.605
+        0.010      yes      0.512             0.596
+        0.020               0.531             0.584
+
+Test AUC-PR, notebook default vs validation-tuned (mean over folds of the 5-seed mean):
+                  default  tuned  mean diff  max |diff| per fold folds tuned wins
+model                                                                            
+GraphSAGE           0.556  0.548     -0.008                0.045           3 of 5
+GraphSAGE (adj.)    0.600  0.605      0.005                0.043           2 of 5
+
+Config chosen on validation, per outer fold:
+model                                    GraphSAGE                             GraphSAGE (adj.)
+fold                                                                                           
+0       {'dropout': 0.5, 'hidden': 16, 'lr': 0.02}    {'dropout': 0.3, 'hidden': 8, 'lr': 0.01}
+1      {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}  {'dropout': 0.3, 'hidden': 16, 'lr': 0.005}
+2      {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}  {'dropout': 0.3, 'hidden': 32, 'lr': 0.005}
+3        {'dropout': 0.5, 'hidden': 8, 'lr': 0.02}   {'dropout': 0.3, 'hidden': 16, 'lr': 0.02}
+4       {'dropout': 0.7, 'hidden': 16, 'lr': 0.02}    {'dropout': 0.5, 'hidden': 8, 'lr': 0.01}
+
+Saved to C:\Users\jrmar\OneDrive\Área de Trabalho\M.O\FGCU\Classes\FALL_2026\ADV_ML_VINOD\VINOD_PAPER\laboratory\results (tag 20261129_231122); total 754s

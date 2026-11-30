@@ -1,0 +1,41 @@
+model,setting,fold,seed,config,AUC-PR
+GraphSAGE,default,0,13,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.707328003055684
+GraphSAGE,default,0,1,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.6961994215445594
+GraphSAGE,default,0,2,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.6975032408829911
+GraphSAGE,default,0,3,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.6979735255751612
+GraphSAGE,default,0,4,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7092846256484143
+GraphSAGE,tuned,0,13,"{'dropout': 0.7, 'hidden': 16, 'lr': 0.01}",0.7362745252463654
+GraphSAGE,tuned,0,1,"{'dropout': 0.7, 'hidden': 16, 'lr': 0.01}",0.7175018805329415
+GraphSAGE,tuned,0,2,"{'dropout': 0.7, 'hidden': 16, 'lr': 0.01}",0.7304559158098017
+GraphSAGE,tuned,0,3,"{'dropout': 0.7, 'hidden': 16, 'lr': 0.01}",0.6959560939924759
+GraphSAGE,tuned,0,4,"{'dropout': 0.7, 'hidden': 16, 'lr': 0.01}",0.7185200295650465
+GraphSAGE,default,1,13,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5087059317928899
+GraphSAGE,default,1,1,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.4988565417758716
+GraphSAGE,default,1,2,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.49417601843092407
+GraphSAGE,default,1,3,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.4837606114175133
+GraphSAGE,default,1,4,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.4963200539775057
+GraphSAGE,tuned,1,13,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.4942336608587451
+GraphSAGE,tuned,1,1,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.4690579656902916
+GraphSAGE,tuned,1,2,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.4833495384245131
+GraphSAGE,tuned,1,3,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.5201637556261759
+GraphSAGE,tuned,1,4,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.4964671611007489
+GraphSAGE (adj.),default,0,13,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.8129935005957516
+GraphSAGE (adj.),default,0,1,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7799159479780409
+GraphSAGE (adj.),default,0,2,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7986591122185354
+GraphSAGE (adj.),default,0,3,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7829344102981921
+GraphSAGE (adj.),default,0,4,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7887196827756748
+GraphSAGE (adj.),tuned,0,13,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.8129935005957516
+GraphSAGE (adj.),tuned,0,1,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7799159479780409
+GraphSAGE (adj.),tuned,0,2,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7986591122185354
+GraphSAGE (adj.),tuned,0,3,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7829344102981921
+GraphSAGE (adj.),tuned,0,4,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.7887196827756748
+GraphSAGE (adj.),default,1,13,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5911674055284974
+GraphSAGE (adj.),default,1,1,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5589324389736974
+GraphSAGE (adj.),default,1,2,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5944880185816394
+GraphSAGE (adj.),default,1,3,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5642743285682857
+GraphSAGE (adj.),default,1,4,"{'dropout': 0.5, 'hidden': 16, 'lr': 0.01}",0.5631433617617378
+GraphSAGE (adj.),tuned,1,13,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.5990845505976372
+GraphSAGE (adj.),tuned,1,1,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.5928265274354524
+GraphSAGE (adj.),tuned,1,2,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.5845669860758684
+GraphSAGE (adj.),tuned,1,3,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.6060513395025394
+GraphSAGE (adj.),tuned,1,4,"{'dropout': 0.3, 'hidden': 16, 'lr': 0.01}",0.5982724800548418
